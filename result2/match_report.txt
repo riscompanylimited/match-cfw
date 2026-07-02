@@ -1,0 +1,229 @@
+============================================================
+PRODUCT MATCHING REPORT: CFW vs Makro
+============================================================
+
+  cfw_total               : 28811
+  makro_total             : 14398
+  barcode_matches         : 0
+  fuzzy_matches           : 5485
+  total_matched           : 5485
+  unmatched_cfw           : 23326
+  match_rate_pct          : 19.04
+  used_translation        : True
+
+
+TOP 30 MATCHES (by score)
+------------------------------------------------------------
+[100.0] [fuzzy_name]
+  CFW  : OLEEN PALM OIL 250 ML X 12 BOTTLE
+  Makro: โอลีน น้ำมันปาล์ม ขวด 250 มล. x 12
+  Price CFW=160.0  Makro=163.0
+
+[100.0] [fuzzy_name]
+  CFW  : KING RICE BRAN OIL ORYZANOL 1 LITRE X1
+  Makro: คิง น้ำมันรำข้าว โอรีซานอล 1 ล.
+  Price CFW=97.0  Makro=98.0
+
+[100.0] [fuzzy_name]
+  CFW  : BENJARONG JASMINE RICE 100% 5 KG X1
+  Makro: เบญจรงค์ ข้าวหอมมะลิ 100% 5 กก.
+  Price CFW=187.0  Makro=185.0
+
+[100.0] [fuzzy_name]
+  CFW  : BENJARONG JASMINE RICE 100% 15 KG X1
+  Makro: เบญจรงค์ ข้าวหอมมะลิ 100% 5 กก.
+  Price CFW=560.0  Makro=185.0
+
+[100.0] [fuzzy_name]
+  CFW  : BENJARONG FRAGRANT RICE 100% 5 KG X1
+  Makro: เบญจรงค์ ข้าวหอม 100% 5 กก.
+  Price CFW=116.0  Makro=116.0
+
+[100.0] [fuzzy_name]
+  CFW  : BENJARONG FRAGRANT RICE 100% 15 KG X1
+  Makro: เบญจรงค์ ข้าวหอม 100% 5 กก.
+  Price CFW=345.0  Makro=116.0
+
+[100.0] [fuzzy_name]
+  CFW  : TIPCO TANGERINE ORANGE JUICE 100% 1 L X3 BOX
+  Makro: ทิปโก้ น้ำส้มเขียวหวาน 100% 1 ล. x 3
+  Price CFW=230.0  Makro=233.0
+
+[100.0] [fuzzy_name]
+  CFW  : MITRPHOL BROWN SUGAR 500 G X 4 BAGS
+  Makro: มิตรผล น้ำตาลทรายแดง 500 ก. x 4
+  Price CFW=105.0  Makro=105.0
+
+[100.0] [fuzzy_name]
+  CFW  : MITRPHOL ROCK SUGAR 500 G X 4 BAGS
+  Makro: มิตรผล น้ำตาลกรวด 500 ก. x 4
+  Price CFW=140.0  Makro=149.0
+
+[100.0] [fuzzy_name]
+  CFW  : SEALECT FITT TUNA STEAK IN BRINE 165 G X 4 CANS
+  Makro: ซีเล็ค ฟิตต์ ทูน่าสเต็กในน้ำเกลือ 165 ก. x 4
+  Price CFW=168.0  Makro=144.0
+
+[100.0] [fuzzy_name]
+  CFW  : SEALECT FITT TUNA STEAK IN BRINE 1885 G X1
+  Makro: ซีเล็ค ฟิตต์ ทูน่าสเต็กในน้ำเกลือ 165 ก. x 4
+  Price CFW=350.0  Makro=144.0
+
+[100.0] [fuzzy_name]
+  CFW  : AKANE MSG 1 KG X1
+  Makro: อากาเนะ ผงชูรส 1 กก.
+  Price CFW=85.0  Makro=88.0
+
+[100.0] [fuzzy_name]
+  CFW  : HERSHEYS CHOCOLATE SYRUP 623 G X1
+  Makro: เฮอร์ชีส์ ไซรัป ช็อกโกแลต 623 ก.
+  Price CFW=175.0  Makro=175.0
+
+[100.0] [fuzzy_name]
+  CFW  : JUNIPER CHOCOLATE TOPPING 1.2 KG X1
+  Makro: จูนิเปอร์ ท็อปปิ้ง ช็อกโกแลต 1.2 กก.
+  Price CFW=155.0  Makro=189.0
+
+[100.0] [fuzzy_name]
+  CFW  : JUNIPER BUTTERSCOTCH TOPPING  500 G X1
+  Makro: จูนิเปอร์ ท็อปปิ้ง บัตเตอร์สก็อตช์ 500 ก.
+  Price CFW=99.0  Makro=119.0
+
+[100.0] [fuzzy_name]
+  CFW  : HEINZ TOMATO KETCHUP 5 KG.X1
+  Makro: ไฮนซ์ ซอสมะเขือเทศ 5 กก.
+  Price CFW=302.0  Makro=318.0
+
+[100.0] [fuzzy_name]
+  CFW  : HEINZ TOMATO KETCHUP 570 G.X1
+  Makro: ไฮนซ์ ซอสมะเขือเทศ 570 ก.
+  Price CFW=155.0  Makro=163.0
+
+[100.0] [fuzzy_name]
+  CFW  : HEINZ TOMATO KETCHUP 300 G.X3
+  Makro: ไฮนซ์ ซอสมะเขือเทศ 300 ก. x 3
+  Price CFW=80.0  Makro=85.0
+
+[100.0] [fuzzy_name]
+  CFW  : HEINZ TOMATO KETCHUP 2.2 KG.X1
+  Makro: ไฮนซ์ ซอสมะเขือเทศ 2.2 กก.
+  Price CFW=145.0  Makro=138.0
+
+[100.0] [fuzzy_name]
+  CFW  : HEINZ TOMATO KETCHUP 600 G.X2
+  Makro: ไฮนซ์ ซอสมะเขือเทศ 300 ก. x 3
+  Price CFW=97.0  Makro=85.0
+
+[100.0] [fuzzy_name]
+  CFW  : HEINZ CHILLI SAUCE 5 KG.X1
+  Makro: ไฮนซ์ ซอสพริก 5 กก.
+  Price CFW=302.0  Makro=318.0
+
+[100.0] [fuzzy_name]
+  CFW  : TWININGS ENGLISH BREAKFAST TEA 2 G X25
+  Makro: ทไวนิงส์ ชาอิงลิชเบรกฟาสต์ 2 ก. x 25
+  Price CFW=283.0  Makro=229.0
+
+[100.0] [fuzzy_name]
+  CFW  : MCCORMICK ITALIAN SEASONING 177 G X1
+  Makro: แม็คคอร์มิค เครื่องปรุงรสอิตาเลี่ยน 177 กรัม
+  Price CFW=374.0  Makro=374.0
+
+[100.0] [fuzzy_name]
+  CFW  : MCCORMICK ROSEMARY LEAVES 170 G X1
+  Makro: แม็คคอร์มิค ใบโรสแมร์รี่ 170 กรัม
+  Price CFW=431.0  Makro=431.0
+
+[100.0] [fuzzy_name]
+  CFW  : RAITIP PEELED PEANUT 500G X6
+  Makro: ไร่ทิพย์ ถัวลิสงเลาะเปลือก 500 ก. x 6
+  Price CFW=275.0  Makro=275.0
+
+[100.0] [fuzzy_name]
+  CFW  : HERITAGE ORGANIC DRIED CRANBERRIES 250G X1
+  Makro: เฮอริเทจ แครนเบอร์รีแห้ง ออร์แกนิค 250 กรัม
+  Price CFW=179.0  Makro=198.0
+
+[100.0] [fuzzy_name]
+  CFW  : KEWPIE SRIRACHA MAYONNAISE 900 G
+  Makro: คิวพี มายองเนสศรีราชา 900 ก.
+  Price CFW=150.0  Makro=140.0
+
+[100.0] [fuzzy_name]
+  CFW  : HOUSE VERMONT CURRY MILD 230 G.
+  Makro: เฮ้าส์ เวอร์มองท์ เครื่องแกงกะหรี่เผ็ดน้อย 230 ก.
+  Price CFW=152.0  Makro=152.0
+
+[100.0] [fuzzy_name]
+  CFW  : HELLMANS REAL MAYONNAISE 460GX1
+  Makro: เฮลแมนส์ เรียลมายองเนส 460 ก.
+  Price CFW=157.0  Makro=175.0
+
+[100.0] [fuzzy_name]
+  CFW  : HODENG PORK TENDON MEATBALL 1KG.
+  Makro: โฮเด้ง ลูกชิ้นเอ็นหมู 1 กก.
+  Price CFW=270.0  Makro=259.0
+
+
+HARDEST-TO-MATCH CFW PRODUCTS (top 20 by best_score)
+------------------------------------------------------------
+  CFW : RICHESSE PLAIN YOGHURT 5 KG.
+  Best: ริชเชส โยเกิร์ตผสมพรุนสกัด 135 ก. x 4 (score=72.0)
+
+  CFW : CHUPA CHUPS CANDY DIP & LICK 9 G X12
+  Best: จูปาจุ๊ปส์ อมยิ้ม ผลไม้ 9.5 ก. x 50 (score=72.0)
+
+  CFW : HERSHEYS SEMI-SWEET CHOCOLATE CHIPS 285G
+  Best: เฮอร์ชีส์ ไซรัป ช็อกโกแลต 623 ก. (score=72.0)
+
+  CFW : NONGSHIM SHIN RAMYUN (MUTI-PACK)
+  Best: [ยกลัง] ชินรามยอน สเทอร์ ไฟร์  Shin Ramyun Stir Fry (Nongshi (score=72.0)
+
+  CFW : AFM YAOWARAT FISH BALLS (RUGBY) 1KG.
+  Best: เอเอฟเอ็ม ลูกชิ้นเต้าหู้หมูเยาวราช 450 ก. (score=72.0)
+
+  CFW : AFM YAOWARAT FISH BALLS (ROUND) 1KG.
+  Best: เอเอฟเอ็ม ลูกชิ้นเต้าหู้หมูเยาวราช 450 ก. (score=72.0)
+
+  CFW : MANORA FRIED PUMPKIN CHIPS CAN 85G
+  Best: มโนห์รา ข้าวเกรียบกุ้งทอด 75 ก. x 4 (score=72.0)
+
+  CFW : LOACKER WAFFLE MINI SQUARE GIFT BOX 160 GRAM
+  Best: ล็อคเกอร์ เวเฟอร์ กิ๊ฟทิน 185 ก. (score=72.0)
+
+  CFW : PEPSI NO SUGAR 245ML X6X4PACK(TRAY)
+  Best: เป๊ปซี่ น้ำอัดลม ไม่มีน้ำตาล 345 มล. x 12 (score=72.0)
+
+  CFW : BMP MINI COCKTAIL ROLLED BACON 300G. X 2
+  Best: บีเอ็มพี สโม้กเบคอน 1 ลัง (1 กก. x 10) (score=72.0)
+
+  CFW : DIS_MEIJI YOGHURT PLAIN 135 G. X 4 PCS.
+  Best: เมจิ โยเกิร์ตมิกซ์เบอร์รี่ 135 ก. x 4 (score=72.0)
+
+  CFW : CALPIS MINI  ORIGINAL 150MLX6X4PACK(CASE)
+  Best: คาลพิส แลคโตะ ออริจินัล 300 มล. x 6 (score=72.0)
+
+  CFW : SCOTCH PUREE PRUNE 40MLX6
+  Best: สก๊อต กิ๊ฟบ็อกซ์ เพียวเร่ พรุน 45 มล. x 11 ขวด (score=72.0)
+
+  CFW : DIS_GSB CHICKEN MINI SMOKED SAUSAGE 500 G.
+  Best: จีเอสบี ไส้กรอกแฟรงค์รมควัน 280 ก. X 2 (score=72.0)
+
+  CFW : KHUN SHINE FRIED GARLIC 500G X20 (CTN)
+  Best: คุณชาย กระเทียมเจียว 500 ก. (score=71.9)
+
+  CFW : FOREMOST OMG DKY STRAWBERRY 170ML.X48
+  Best: โฟร์โมสต์ นมยูเอชที รสสตรอเบอรี่ 165 มล. x 48 (score=71.9)
+
+  CFW : LACTASOY SOYMILK UNSWEETENED 200ML.X36
+  Best: แลคตาซอย น้ำนมถั่วเหลือง ยูเอชที รสหวาน 200 มล. x 36 (score=71.9)
+
+  CFW : CHICKEN DRUMSTICK TRIMMING KG(BLK)
+  Best: น่องไก่ แพ็คถาด กก.ละ (score=71.9)
+
+  CFW : PICANTE SUKIYAKI SAUCE 800G.
+  Best: ม้าบิน น้ำจิ้มสุกี้กวางตุ้ง 340 ก. (score=71.9)
+
+  CFW : GIOVANNIES PARMESAN POWDER 100 G.
+  Best: เอโร่ พาเมซานชีส ชนิดผง 500G X 12 (score=71.9)
+

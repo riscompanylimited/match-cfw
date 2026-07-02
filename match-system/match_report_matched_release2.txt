@@ -1,0 +1,381 @@
+============================================================
+PRODUCT MATCHING REPORT: CFW vs Makro
+============================================================
+
+  cfw_total               : 193
+  makro_total             : 14398
+  barcode_matches         : 0
+  fuzzy_matches           : 58
+  dis_variant_matches     : 0
+  review_candidates       : 24
+  total_matched           : 58
+  total_proposed          : 82
+  unmatched_cfw           : 111
+  match_rate_pct          : 30.05
+  proposed_match_rate_pct : 42.49
+  used_translation        : True
+  coarse_top_k            : 150
+  score_threshold         : 0.38
+  review_threshold        : 0.42
+  confidence_tier_counts  : {'high': 16, 'medium': 42, 'review': 24, 'unmatched': 111}
+  confidence_tier_pct     : {'high': 8.29, 'medium': 21.76, 'review': 12.44, 'unmatched': 57.51}
+  weights                 : {'name': 0.55, 'brand': 0.18, 'model': 0.1, 'price': 0.05, 'volume': 0.06, 'dimensions': 0.06}
+
+
+CONFIDENCE BREAKDOWN (% of all CFW products)
+============================================================
+  HIGH   (score>=0.55, est. >95% precision) :   8.29%  (16 / 193)
+  MEDIUM (score 0.42-0.55, est. 80-95%)     :  21.76%  (42 / 193)
+  REVIEW (score 0.35-0.42, needs human check):  12.44%  (24 / 193)
+  UNMATCHED (score<0.35, no viable match)   :  57.51%  (111 / 193)
+============================================================
+
+
+TOP 30 MATCHES
+------------------------------------------------------------
+[0.6642] [fuzzy_tfidf]
+  CFW  : AFM FROZEN CHEESE BALLS 500 G. X28 PCS.
+  Makro: เอเอฟเอ็ม ชีสบอลแช่แข็ง 500 ก.
+  Price: CFW=0  Makro=99.0
+  name=0.435 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.000
+
+[0.6381] [fuzzy_tfidf]
+  CFW  : ANCHOR CREAM CHEESE 1 KG.
+  Makro: แองเคอร์ ครีมชีส 1 กก.
+  Price: CFW=0  Makro=340.0
+  name=0.405 brand=0.166 model=0.000 price=0.000 vol=0.000 dim=0.020
+
+[0.6327] [fuzzy_tfidf]
+  CFW  : CAROLINE CREAM CHEESE 2 KG.
+  Makro: คาโรไลน์ ครีมชีสสด 2 กก.
+  Price: CFW=0  Makro=635.0
+  name=0.386 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.020
+
+[0.6222] [fuzzy_tfidf]
+  CFW  : AFM SMOKED CRISPY SKIN CHEESE STUFFED CHICKEN SAUSAGE 500G.
+  Makro: เอเอฟเอ็ม ไส้กรอกไก่รมควันหนังกรอบสอดไส้ชีส 500 ก.
+  Price: CFW=0  Makro=83.0
+  name=0.396 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.000
+
+[0.6074] [fuzzy_tfidf]
+  CFW  : OHAYO KINU TOFU 300G.
+  Makro: โอฮาโย เต้าหู้คินุ 300 ก.
+  Price: CFW=0  Makro=35.0
+  name=0.382 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.000
+
+[0.6074] [fuzzy_tfidf]
+  CFW  : OHAYO MOMEN TOFU 200G.
+  Makro: โอฮาโย เต้าหู้โมเมน 200 ก.
+  Price: CFW=0  Makro=35.0
+  name=0.382 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.000
+
+[0.6041] [fuzzy_tfidf]
+  CFW  : A CHOICE CRISPY SKIN CHICKEN FRANK SAUSAGE 1 KG.
+  Makro: เอโร่ ไส้กรอกแฟรงค์ไก่หนังกรอบ 1 กก.
+  Price: CFW=0  Makro=119.0
+  name=0.337 brand=0.162 model=0.000 price=0.000 vol=0.060 dim=0.000
+
+[0.5895] [fuzzy_tfidf]
+  CFW  : LAEMTHONG CHICKEN SAUSAGE 1KG.
+  Makro: แหลมทอง ไส้กรอกไก่ 1 กก.
+  Price: CFW=0  Makro=75.0
+  name=0.386 brand=0.160 model=0.000 price=0.000 vol=0.000 dim=0.000
+
+[0.5839] [fuzzy_tfidf]
+  CFW  : OISHI EATO FROZEN STEAMED PORK GYOZA 30 PCS. 600 G.
+  Makro: โออิชิ เกี๊ยวซ่าไส้หมู 600 ก. 30 ชิ้น
+  Price: CFW=0  Makro=161.0
+  name=0.361 brand=0.138 model=0.000 price=0.000 vol=0.000 dim=0.020
+
+[0.5760] [fuzzy_tfidf]
+  CFW  : MAGNOLIA DAIRY WHIPPING CREAM 946 ML.
+  Makro: แมกโนเลีย วิปปิ้งครีม 946 มล.
+  Price: CFW=0  Makro=199.0
+  name=0.313 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.040
+
+[0.5756] [fuzzy_tfidf]
+  CFW  : KASET EGG TOFU 105G. X 5
+  Makro: ตราเกษตร เต้าหู้ไข่ไก่ 105 ก. x 5
+  Price: CFW=0  Makro=50.0
+  name=0.404 brand=0.108 model=0.000 price=0.000 vol=0.000 dim=0.000
+
+[0.5700] [fuzzy_tfidf]
+  CFW  : MEIJI PASTEURIZED MILK PLAIN 2 L.
+  Makro: เมจิ นมสดพาสเจอร์ไรซ์ รสจืด 2 ล.
+  Price: CFW=0  Makro=99.75
+  name=0.308 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.040
+
+[0.5627] [fuzzy_tfidf]
+  CFW  : ANCHOR EXTRA YIELD COOKING CREAM 1 L.
+  Makro: แองเคอร์ เอ็กซ์ตร้า ยีลด์ คุกกิ้งครีม 1 ล.
+  Price: CFW=0  Makro=219.0
+  name=0.335 brand=0.166 model=0.000 price=0.000 vol=0.000 dim=0.020
+
+[0.5509] [fuzzy_tfidf]
+  CFW  : A CHOICE CHICKEN BOLOGNA 1 KG.
+  Makro: เอโร่ โบโลน่าไก่ 1 กก.
+  Price: CFW=0  Makro=115.0
+  name=0.288 brand=0.162 model=0.000 price=0.000 vol=0.060 dim=0.000
+
+[0.5507] [fuzzy_tfidf]
+  CFW  : MAGNOLIA PASTEURIZED PLAIN MILK 5 L.
+  Makro: แมกโนเลีย นมพาสเจอร์ไรซ์ 5 ล.
+  Price: CFW=0  Makro=222.0
+  name=0.310 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.020
+
+[0.5501] [fuzzy_tfidf]
+  CFW  : MAHACHAI RUGBY FISH BALL 800G.
+  Makro: มหาชัย ลูกชิ้นปลารักบี้ 800 ก.
+  Price: CFW=0  Makro=92.0
+  name=0.329 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.000
+
+[0.5476] [fuzzy_tfidf]
+  CFW  : A CHOICE CRISPY SKIN SMOKED CHICKEN BREAKFAST SAUSAGE 1 KG.
+  Makro: เอโร่ ไส้กรอกเบรคฟัสรมควันหนังกรอบ 1 กก.
+  Price: CFW=0  Makro=139.0
+  name=0.285 brand=0.162 model=0.000 price=0.000 vol=0.060 dim=0.000
+
+[0.5469] [fuzzy_tfidf]
+  CFW  : LITTLE CHEF FROZEN SESAME BALL 480 G.
+  Makro: ลิตเติลเชฟ บัวลอยงาดำแช่แข็ง 480 ก.
+  Price: CFW=0  Makro=140.0
+  name=0.335 brand=0.152 model=0.000 price=0.000 vol=0.000 dim=0.020
+
+[0.5394] [fuzzy_tfidf]
+  CFW  : ANCHOR DAIRY WHIPPING CREAM 1 L.
+  Makro: แองเคอร์ วิปปิ้งครีม 1 ล.
+  Price: CFW=0  Makro=239.0
+  name=0.313 brand=0.166 model=0.000 price=0.000 vol=0.000 dim=0.020
+
+[0.5291] [fuzzy_tfidf]
+  CFW  : TGM SMOKED BACON 500G.
+  Makro: ทีจีเอ็ม เบคอนรมควัน 500 ก.
+  Price: CFW=0  Makro=249.0
+  name=0.310 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.000
+
+[0.5268] [fuzzy_tfidf]
+  CFW  : MEIJI PASTEURIZED MILK PLAIN 5 L.
+  Makro: เมจิ นมสดพาสเจอร์ไรซ์ รสจืด 5 ล.
+  Price: CFW=0  Makro=225.5
+  name=0.308 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.000
+
+[0.5178] [fuzzy_tfidf]
+  CFW  : MAHACHAI DONUT FISH BALL 800G.
+  Makro: มหาชัย ลูกชิ้นปลาบุ๋ม 800 ก.
+  Price: CFW=0  Makro=99.0
+  name=0.299 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.000
+
+[0.5168] [fuzzy_tfidf]
+  CFW  : TULIP COCOA POWDER DARK BROWN 440G X 2 PCS
+  Makro: ทิวลิป ผงโกโก้สีเข้ม 440 ก. x 2
+  Price: CFW=0  Makro=406.0
+  name=0.280 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.000
+
+[0.5165] [fuzzy_tfidf]
+  CFW  : GREEN GARDEN BRAND 100% ORANGE JUICE WITH PULP 5L.
+  Makro: กรีนการ์เด้น น้ำส้ม 100% พร้อมเนื้อส้ม 5 ล.
+  Price: CFW=0  Makro=299.0
+  name=0.334 brand=0.144 model=0.000 price=0.000 vol=0.000 dim=0.000
+
+[0.5159] [fuzzy_tfidf]
+  CFW  : ALLOWRIE VALUE UNSALTED COMPOUND BUTTER BLEND 5 KG.
+  Makro: อลาวรี่ บัตเตอร์เนยจืด แวลูคอมพาวด์ 5 กก.
+  Price: CFW=0  Makro=900.0
+  name=0.314 brand=0.144 model=0.000 price=0.000 vol=0.000 dim=0.020
+
+[0.5129] [fuzzy_tfidf]
+  CFW  : A CHOICE CHILI CHICKEN BOLOGNA1 KG.
+  Makro: เอโร่ โบโลน่าไก่พริก 1 กก.
+  Price: CFW=0  Makro=133.0
+  name=0.253 brand=0.162 model=0.000 price=0.000 vol=0.060 dim=0.000
+
+[0.5121] [fuzzy_tfidf]
+  CFW  : MEIJI YOGHURT WITH MIXED BERRY 135 G. X 4 PCS.
+  Makro: เมจิ โยเกิร์ตมิกซ์เบอร์รี่ 135 ก. x 4
+  Price: CFW=0  Makro=58.0
+  name=0.276 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.000
+
+[0.5118] [fuzzy_tfidf]
+  CFW  : PHILADELPHIA CREAM CHEESE 250 G.
+  Makro: ฟิลาเดลเฟีย ครีมชีสออริจินัล 250 ก.
+  Price: CFW=0  Makro=149.0
+  name=0.310 brand=0.144 model=0.000 price=0.000 vol=0.000 dim=0.020
+
+[0.5050] [fuzzy_tfidf]
+  CFW  : AFM YAOWARAT FISH TOFU 500G.
+  Makro: เอเอฟเอ็ม เต้าหู้ปลา สูตรเยาวราช 500 ก.
+  Price: CFW=0  Makro=49.0
+  name=0.288 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.000
+
+[0.5039] [fuzzy_tfidf]
+  CFW  : MAHACHAI PAD THAI NOODLE 1KG.
+  Makro: มหาชัย เส้นผัดไทย 1 กก.
+  Price: CFW=0  Makro=38.0
+  name=0.267 brand=0.180 model=0.000 price=0.000 vol=0.000 dim=0.020
+
+
+REVIEW QUEUE (top 20 by score)
+------------------------------------------------------------
+[0.4198] [review_queue]
+  CFW  : MEIJI YOGHURT PLAIN 135 G. X 4 PCS.
+  Makro: เมจิ โยเกิร์ต สูตรไม่เติมน้ำตาล รสออริจินอล 135 ก. x 4
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4193] [review_queue]
+  CFW  : BMP COMBINATION SCRAP SAUSAGE 500 G.
+  Makro: บีเอ็มพี เบคอนพันไส้กรอกกลาง 500 ก.
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4168] [review_queue]
+  CFW  : SURAPON FOODS FROZEN SHRIMP SHUMAI 960 G. X60 PCS.
+  Makro: สุรพลฟู้ดส์ ขนมจีบสองสหายแช่แข็ง 960 ก. (60 ชิ้น/แพ็ค) x 5
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4168] [review_queue]
+  CFW  : WHITE SESAME SEED A CHOICE BRAND 500G X1
+  Makro: เอโร่ งาขาว 500 ก. x 6
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4168] [review_queue]
+  CFW  : GREEN MUNG BEANS A CHOICE BRAND 500G X1
+  Makro: เอโร่ ถั่วเขียว 500 ก. x 6
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4155] [review_queue]
+  CFW  : DUTCHIE PROBIOTIC YOGHURT WITH CEREAL BEANS AND LOTUS NUTS 1
+  Makro: DUTCHIE Cereal Yoghurt 135 g x 4
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4153] [review_queue]
+  CFW  : GODENG BEEF MEATBALL 1KG.
+  Makro: โกเด้ง ลูกชิ้นเนื้อ 1 กก.
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4111] [review_queue]
+  CFW  : FZ A CHOICE MIXED VEGETABLE 1 KG.X1
+  Makro: เอโร่ ผักรวมแช่แข็ง 1 กก.
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4053] [review_queue]
+  CFW  : MMILK PASTEURIZED MILK PLAIN FLAVOUR 2 L.
+  Makro: เอ็มมิลค์ นมสด 2 ล.
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4031] [review_queue]
+  CFW  : MEIJI YOGHURT GRAPE FLAVOURED WITH NATA DE COCO 135 G. X 4 P
+  Makro: เมจิ โยเกิร์ต รสองุ่นผสมวุ้นมะพร้าว 135 ก. x 4
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4031] [review_queue]
+  CFW  : MEIJI YOGHURT PEACH FLAVOURED WITH NATA DE COCO 135 G. X 4 P
+  Makro: เมจิ โยเกิร์ต รสพีชผสมวุ้นมะพร้าว 135 ก. x 4
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4007] [review_queue]
+  CFW  : FZ A CHOICE STRAWBERRY 1 KG.X10 (CTN)
+  Makro: เอโร่ สตรอว์เบอร์รีแช่แข็ง 1 กก. x 10
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4007] [review_queue]
+  CFW  : FZ A CHOICE RASPBERRY 1 KG.X10 (CTN)
+  Makro: เอโร่ ราสป์เบอร์รีแช่แข็ง 1 กก. x 10
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4007] [review_queue]
+  CFW  : FZ A CHOICE MULBERRY 1 KG.X10 (CTN)
+  Makro: เอโร่ มัลเบอร์รีแช่แข็ง 1 กก. x 10
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.3982] [review_queue]
+  CFW  : FZ A CHOICE BLUEBERRY 1 KG.X10 (CTN)
+  Makro: เอโร่ บลูเบอร์รีแช่แข็ง 1 กก. x 10
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.3974] [review_queue]
+  CFW  : MEIJI YOGHURT NATA DE COCONUT 135 G. X 4 PCS.
+  Makro: เมจิ โยเกิร์ตผสมวุ้นมะพร้าว 135 กรัม x 4 ถ้วย
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.3951] [review_queue]
+  CFW  : SAMBUA FRIED BEANCURD ROLL 160G.
+  Makro: สามบัว ฟองเต้าหู้ม้วนทอด 160 ก.X1
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.3945] [review_queue]
+  CFW  : FZ A CHOICE GREEN SOYBEANS 1 KG.X10 (CTN)
+  Makro: เอโร่ ถั่วแระญี่ปุ่นแช่แข็ง 1 กก. x 10
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.3919] [review_queue]
+  CFW  : LITTLE CHEF FROZEN SHRIMP SPRING ROLL 1 KG.
+  Makro: ลิตเติลเชฟ ปอเปี๊ยะกุ้งแช่แข็ง 40ชิ้น 1000ก.
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.3907] [review_queue]
+  CFW  : FZ A CHOICE CHAMPIGNON SLICED 1 KG.X1
+  Makro: เอโร่ เห็ดแชมปิญองสไลด์แช่แข็ง 1 กก.
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+
+HARDEST-TO-MATCH (top 20 by best_score)
+------------------------------------------------------------
+  CFW : MEIJI MELON FLAVOURED YOGHURT WITH NATA DE COCO 135 G. X 4 P
+  Best: เมจิ โยเกิร์ตผสมวุ้นมะพร้าว 135 กรัม x 4 ถ้วย (score=0.3788)
+
+  CFW : FZ A CHOICE RASPBERRY 1 KG.X1
+  Best: เอโร่ ราสป์เบอร์รีแช่แข็ง 1 กก. (score=0.3777)
+
+  CFW : FZ A CHOICE MULBERRY 1 KG.X1
+  Best: เอโร่ มัลเบอร์รีแช่แข็ง 1 กก. (score=0.3777)
+
+  CFW : FZ A CHOICE AVOCADO 1 KG.X10 (CTN)
+  Best: เอโร่ อโวคาโดผ่าครึ่งแช่แข็ง 1 กก. x 10 (score=0.3774)
+
+  CFW : DUTCHIE PROBIOTIC ORIGINAL YOGHURT 125 G. X4
+  Best: ดัชชี่ โยเกิร์ต รสธรรมชาติ 125 ก. x 4 (score=0.3747)
+
+  CFW : UMINO FROZEN SEASONED TAKO WASABI 1 KG.
+  Best: อาซูมะ ทาโกะวาซาบิ ยำหมึกปรุงรสวาซาบิแช่แข็ง 1 กก. (score=0.3708)
+
+  CFW : YOLIDA YOGURT NATIRAL 1.8 KG.
+  Best: โยลิดา โยเกิร์ต ไขมันต่ำ รสธรรมชาติ 1.8 ล. (score=0.3702)
+
+  CFW : DUTCHIE PROBIOTIC YOGHURT WITH NATA DE COCO 125 G. X4
+  Best: ดัชชี่ โยเกิร์ต ผสมวุ้นมะพร้าว 125 ก. x 4 (score=0.3696)
+
+  CFW : PFP FROZEN SEAFOOD TOFU CURD(SEAWEED) 500 G.
+  Best: พีเอฟพี เต้าหู้ปลาไส้เห็ดหอม 500 ก. x 20 (score=0.3685)
+
+  CFW : TASTY LIFE FROZEN MOZZARELLA CHEESE SHREDDED 1 KG.
+  Best: เทสตี้ไวลด์ หนอนไหมแช่แข็ง 1 กก. (score=0.3676)
+
+  CFW : GODENG BEEF TENDON MEATBALL 1KG.
+  Best: โกเด้ง ลูกชิ้นเอ็นเนื้อ 1 กก. (score=0.3647)
+
+  CFW : A CHOICE LARGE DRIED SHITAKE MUSHROOM 500G X1
+  Best: เห็ดเข็มทอง 500 ก. (score=0.3631)
+
+  CFW : MASTER MARTINI PLEASURE GOLD 1 L.
+  Best: มาสเตอร์มาร์ตินี มอนนาลิซ่าครีม 1 ล. (score=0.363)
+
+  CFW : FZ A CHOICE CHAMPIGNON SLICED 1 KG.X10 (CTN)
+  Best: เอโร่ เห็ดแชมปิญองสไลด์แช่แข็ง 1 กก. (score=0.362)
+
+  CFW : FZ A CHOICE CHOPPED SPINACH 1 KG.X10 (CTN)
+  Best: เอโร่ ผักโขมสับแช่แข็ง 1 กก. x 10 (score=0.3604)
+
+  CFW : FZ A CHOICE STRAWBERRY 1 KG.X1
+  Best: เอโร่ สตรอว์เบอร์รีแช่แข็ง 1 กก. (score=0.3561)
+
+  CFW : GROUND CHILI A CHOICE BRAND 1000G X1
+  Best: เอโร่ น้ำจิ้มสุกี้ 1000 กรัม (score=0.3543)
+
+  CFW : DARAYA FROZEN TOFU CHEESE 500 G.
+  Best: ดารายะ ลูกชิ้นปลา ไส้ไข่ปลา 500 ก. (score=0.3533)
+
+  CFW : FZ A CHOICE BLUEBERRY 1 KG.X1
+  Best: เอโร่ บลูเบอร์รีแช่แข็ง 1 กก. (score=0.3532)
+
+  CFW : TORII FROZEN JAPANESE SEASONED SEAWEED 1 KG.
+  Best: ฮาโตะ ยำสาหร่ายสีเขียวแช่แข็ง 1 กก. (score=0.3511)
+

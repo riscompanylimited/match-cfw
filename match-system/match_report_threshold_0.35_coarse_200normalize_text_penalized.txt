@@ -1,0 +1,262 @@
+============================================================
+PRODUCT MATCHING REPORT: CFW vs Makro
+============================================================
+
+  cfw_total               : 28811
+  makro_total             : 14398
+  barcode_matches         : 0
+  fuzzy_matches           : 9600
+  total_matched           : 9600
+  unmatched_cfw           : 19211
+  match_rate_pct          : 33.32
+  used_translation        : True
+  coarse_top_k            : 200
+  score_threshold         : 0.35
+  weights                 : {'name': 0.55, 'brand': 0.18, 'model': 0.1, 'price': 0.05, 'volume': 0.06, 'dimensions': 0.06}
+
+
+TOP 30 MATCHES
+------------------------------------------------------------
+[0.7816] [fuzzy_tfidf]
+  CFW  : HEINZ MAYONNAISE 1 KG
+  Makro: ไฮนซ์ มายองเนส  1 กก.
+  Price: CFW=149.0  Makro=139.0
+  name=0.495 brand=0.180 model=0.000 price=0.047 vol=0.060 dim=0.000
+
+[0.7650] [fuzzy_tfidf]
+  CFW  : TGM LIVER SAUSAGE 130 G.
+  Makro: ทีจีเอ็ม ไส้กรอกตับบด 130 ก.
+  Price: CFW=95.0  Makro=95.0
+  name=0.495 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.040
+
+[0.7650] [fuzzy_tfidf]
+  CFW  : SPONSOR ACTIVE VITAMIN C 250 ML X6
+  Makro: สปอนเซอร์ แอคทีฟ วิตามินซี 250 มล. x  6
+  Price: CFW=60.0  Makro=60.0
+  name=0.495 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.040
+
+[0.7544] [fuzzy_tfidf]
+  CFW  : BLUE BAND MARGARINE 454 G.
+  Makro: บลูแบนด์ มาการีน 454 ก.
+  Price: CFW=95.0  Makro=95.0
+  name=0.495 brand=0.169 model=0.000 price=0.050 vol=0.000 dim=0.040
+
+[0.7536] [fuzzy_tfidf]
+  CFW  : KSL WHITE SUGAR 1 KG X 5 BAGS
+  Makro: เคเอสแอล น้ำตาลทรายขาว 1 กก. x 5
+  Price: CFW=130.0  Makro=130.0
+  name=0.464 brand=0.180 model=0.000 price=0.050 vol=0.060 dim=0.000
+
+[0.7490] [fuzzy_tfidf]
+  CFW  : EMBORG WHIPPED CREAM SPRAY 250 G.
+  Makro: เอ็มบอร์ก วิปครีมสเปรย์ 250 ก.
+  Price: CFW=175.0  Makro=199.0
+  name=0.495 brand=0.180 model=0.000 price=0.034 vol=0.000 dim=0.040
+
+[0.7458] [fuzzy_tfidf]
+  CFW  : EMBORG PERFECT CHEESE 12 SLICES 200 G.
+  Makro: เอ็มบอร์ก ชีสแผ่น เพอร์เฟคสไลซ์ 12 สไลซ์ 200 ก.
+  Price: CFW=89.0  Makro=109.0
+  name=0.495 brand=0.180 model=0.000 price=0.031 vol=0.000 dim=0.040
+
+[0.7450] [fuzzy_tfidf]
+  CFW  : TWININGS JASMINE GREEN TEA 1.8 G X25
+  Makro: ทไวนิงส์ ชาเขียวมะลิ 1.8 ก. x 25
+  Price: CFW=283.0  Makro=283.0
+  name=0.495 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7450] [fuzzy_tfidf]
+  CFW  : TGM PEPPER SALAMI 200G.
+  Makro: ทีจีเอ็ม เปปเปอร์ซาลามี่ 200กรัม
+  Price: CFW=259.0  Makro=259.0
+  name=0.495 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7450] [fuzzy_tfidf]
+  CFW  : EVIAN NATURAL MINERAL WATER 330 ML X6
+  Makro: เอเวียง น้ำแร่ธรรมชาติ 330 มล. x 6
+  Price: CFW=190.0  Makro=190.0
+  name=0.495 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7450] [fuzzy_tfidf]
+  CFW  : EVIAN NATURAL MINERAL WATER 500 ML X6
+  Makro: เอเวียง น้ำแร่ธรรมชาติ 500 มล. x 6
+  Price: CFW=247.0  Makro=247.0
+  name=0.495 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7450] [fuzzy_tfidf]
+  CFW  : ICHITAN GREEN TEA HONEY LEMON 280 ML X6
+  Makro: อิชิตัน ชาเขียว น้ำผึ้งมะนาว 280 มล. x 6
+  Price: CFW=50.0  Makro=50.0
+  name=0.495 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7450] [fuzzy_tfidf]
+  CFW  : ICHITAN GREEN TEA HONEY LEMON 420 ML X6
+  Makro: อิชิตัน ชาเขียว น้ำผึ้งมะนาว 420 มล. x 6
+  Price: CFW=89.0  Makro=89.0
+  name=0.495 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7450] [fuzzy_tfidf]
+  CFW  : MANSOME L-GLUTATHIONE 430 ML X6
+  Makro: แมนซั่ม แอลกลูตาไธโอน 430 มล. x 6
+  Price: CFW=91.0  Makro=91.0
+  name=0.495 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7450] [fuzzy_tfidf]
+  CFW  : CRYSTAL DRINKING WATER 350 ML.X12
+  Makro: คริสตัล น้ำดื่ม 350 มล. x 12
+  Price: CFW=47.0  Makro=47.0
+  name=0.495 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7450] [fuzzy_tfidf]
+  CFW  : TULIP COMPOUND WHITE 1 KG
+  Makro: ทิวลิป ไวท์คอมพาวด์ 1 กก.
+  Price: CFW=228.0  Makro=228.0
+  name=0.495 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7450] [fuzzy_tfidf]
+  CFW  : EMBORG COOKING CREAM 200 ML.
+  Makro: เอ็มบอร์ก คุกกิ้งครีม 200 มล.
+  Price: CFW=95.0  Makro=95.0
+  name=0.495 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7450] [fuzzy_tfidf]
+  CFW  : READY BLINK 150 ML X10
+  Makro: เรดดี้ บลิ้งค์ 150 มล. x 10
+  Price: CFW=120.0  Makro=120.0
+  name=0.495 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7441] [fuzzy_tfidf]
+  CFW  : BERTOLLI EXTRA VIRGIN OLIVE OIL 500 ML.
+  Makro: เบอร์ทอลลี่ น้ำมันมะกอก เอ็กซ์ตร้าเวอร์จิ้น 500 มิลลิลิตร
+  Price: CFW=403.0  Makro=410.0
+  name=0.495 brand=0.180 model=0.000 price=0.049 vol=0.000 dim=0.020
+
+[0.7421] [fuzzy_tfidf]
+  CFW  : HEINZ TOMATO KETCHUP 300 G.X3
+  Makro: ไฮนซ์ ซอสมะเขือเทศ 300 ก. x 3
+  Price: CFW=80.0  Makro=85.0
+  name=0.495 brand=0.180 model=0.000 price=0.047 vol=0.000 dim=0.020
+
+[0.7336] [fuzzy_tfidf]
+  CFW  : MEIJI RAY PASTEURIZED MILK PLAIN 2 L.
+  Makro: เมจิ เรย์ นมพาสเจอร์ไรส์ 2 ล.
+  Price: CFW=105.0  Makro=105.0
+  name=0.464 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.040
+
+[0.7328] [fuzzy_tfidf]
+  CFW  : KING RICE BRAN OIL 1 LITRE X1
+  Makro: คิง น้ำมันรำข้าว 1 ล.
+  Price: CFW=68.0  Makro=67.0
+  name=0.464 brand=0.180 model=0.000 price=0.049 vol=0.000 dim=0.040
+
+[0.7327] [fuzzy_tfidf]
+  CFW  : KING RICE BRAN OIL 5 LITRE X1
+  Makro: คิง น้ำมันรำข้าว 5 ล.
+  Price: CFW=335.0  Makro=329.0
+  name=0.464 brand=0.180 model=0.000 price=0.049 vol=0.000 dim=0.040
+
+[0.7312] [fuzzy_tfidf]
+  CFW  : ANCHOR CREAM CHEESE 1 KG.
+  Makro: แองเคอร์ ครีมชีส 1 กก.
+  Price: CFW=340.0  Makro=340.0
+  name=0.495 brand=0.166 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7312] [fuzzy_tfidf]
+  CFW  : ANCHOR EXTRA YIELD COOKING CREAM 1 L.
+  Makro: แองเคอร์ เอ็กซ์ตร้า ยีลด์ คุกกิ้งครีม 1 ล.
+  Price: CFW=219.0  Makro=219.0
+  name=0.495 brand=0.166 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7300] [fuzzy_tfidf]
+  CFW  : KSL WHITE SUGAR 1 KG X 25 BAGS (SACK)
+  Makro: เคเอสแอล น้ำตาลทรายขาว 1 กก. x 25
+  Price: CFW=650.0  Makro=650.0
+  name=0.440 brand=0.180 model=0.000 price=0.050 vol=0.060 dim=0.000
+
+[0.7283] [fuzzy_tfidf]
+  CFW  : NATUREL CANOLA OIL 1 LITRE X1
+  Makro: เนเชอเรล น้ำมันคาโนล่า 1 ล.
+  Price: CFW=82.0  Makro=82.0
+  name=0.458 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.040
+
+[0.7283] [fuzzy_tfidf]
+  CFW  : NATUREL CANOLA OIL 5 LITRE X1
+  Makro: เนเชอเรล น้ำมันคาโนล่า 5 ล.
+  Price: CFW=410.0  Makro=410.0
+  name=0.458 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.040
+
+[0.7283] [fuzzy_tfidf]
+  CFW  : MAGNOLIA DAIRY WHIPPING CREAM 946 ML.
+  Makro: แมกโนเลีย วิปปิ้งครีม 946 มล.
+  Price: CFW=199.0  Makro=199.0
+  name=0.458 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.040
+
+[0.7283] [fuzzy_tfidf]
+  CFW  : ORCHID PURE BUTTER SALTED 200 G.
+  Makro: ออร์คิดเนยเค็ม 200 ก.
+  Price: CFW=129.0  Makro=129.0
+  name=0.458 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.040
+
+
+HARDEST-TO-MATCH (top 20 by best_score)
+------------------------------------------------------------
+  CFW : PORK FAT DICE KG
+  Best: มันหมูตัดเส้น แพ็คถาด 1 กก. (score=0.3499)
+
+  CFW : SURAPON FOODS FROZEN PORK GYOZA 600 G. X30 PCS. X8 PACK (CAR
+  Best: เอโร่ เกี๊ยวซ่าหมูแช่แข็ง 600 ก. x 12 (score=0.3499)
+
+  CFW : TYSON FROZEN GRILLED TENDER CHICKEN 1 KG.
+  Best: เอโร่ นักเก็ตไก่แช่แข็ง 1 กก. (score=0.3499)
+
+  CFW : JULIES PEANUT BUTTER SANDWICH 540G
+  Best: จูลี่ส์ ขนมปังกรอบสอดไส้เนยถั่ว 540 ก. (score=0.3499)
+
+  CFW : FZ A CHOICE CHAMPIGNON SLICED 1 KG.X10 (CTN)
+  Best: เอโร่ เห็ดแชมปิญองสไลด์แช่แข็ง 1 กก. x 10 (score=0.3499)
+
+  CFW : FZ A CHOICE SWEET CORN CUT 1 KG.X1
+  Best: เอโร่ ข้าวโพดหวานแช่แข็ง 1 กก. (score=0.3499)
+
+  CFW : DIS_PORK FAT DICE KG
+  Best: มันหมูตัดเส้น แพ็คถาด 1 กก. (score=0.3499)
+
+  CFW : PDN FROZEN MARINATED PORK 45 G. X 40 PCS.
+  Best: เอโร่ หมูหมักร้อยตอกแช่แข็ง 45 ก. x 20 (score=0.3499)
+
+  CFW : DISCOUNT FZ FRUIT AND VEGGIE PASSION FRUIT PUREE SEEDLESS 1 
+  Best: เซพแพ็ค น้ำเสาวรสไม่มีเมล็ดแช่แข็ง 1 กก. (score=0.3499)
+
+  CFW : VFOOD MINI GOLDEN BISCUIT WITH PINEAPPLE JAM 5 KGX1
+  Best: เอโร่ มินิจักรทอง แครกเกอร์ไส้แยมสับปะรด 5 กก. (score=0.3498)
+
+  CFW : TROLLI GUMMY SOUR COLA CLUB 30 GRAM X12
+  Best: ทรอลลี่ ซาวร์ โคล่า คลับ เยลลี่กลิ่นโคล่า 12 ก. x 12 (score=0.3498)
+
+  CFW : JULIES PEANUT BUTTER SANDWICH 360G
+  Best: จูลี่ส์ ขนมปังกรอบ รสเนยถั่วจูลี่ 360 ก. (score=0.3498)
+
+  CFW : FROZEN INARI FRIED TOFU 60 PCS. 1 KG. X 10 PACK (CARTON)
+  Best: เอโร่ เต้าหู้ชีสแช่แข็ง 1 กก. x 10 (score=0.3498)
+
+  CFW : CHILE PERU SEEDLESS RED GRAPES CASE KILOGRAM
+  Best: องุ่นแดงมีเมล็ด นำเข้าจากชิลี/เปรู กก.ละ (score=0.3498)
+
+  CFW : FLYING TIGER PEANUTS 5 KG X1
+  Best: เอโร่ ถั่วลิสง 5 กก. (score=0.3498)
+
+  CFW : DISCOUNT FLYING TIGER PEANUTS 5 KG X1
+  Best: เอโร่ ถั่วลิสง 5 กก. (score=0.3498)
+
+  CFW : BEEBO FROZEN SHRIMP CAKE 480 G.
+  Best: เจด ดราก้อน เกี๊ยวกุ้งแช่แข็ง 480 ก. 24 ชิ้น (score=0.3497)
+
+  CFW : AUSTRALIA BEEF SLICE SIRLOIN  KG
+  Best: เอโร่xนิดา สันนอกวัวตัดสเต็กแช่แข็ง 1 กก. (score=0.3497)
+
+  CFW : DIS_NSF FROZEN RICE CAKE 1 KG.
+  Best: ปลาดุกหั่นชิ้นแช่แข็ง 1 กิโลกรัม (score=0.3497)
+
+  CFW : AUSTRALIA BEEF SIRLOIN MINCED KG
+  Best: เอโร่xนิดา สันนอกวัวตัดสเต็กแช่แข็ง 1 กก. (score=0.3497)
+

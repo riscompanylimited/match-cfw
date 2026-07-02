@@ -1,0 +1,228 @@
+============================================================
+PRODUCT MATCHING REPORT: CFW vs Makro
+============================================================
+
+  cfw_total             : 28811
+  makro_total           : 14398
+  barcode_matches       : 0
+  fuzzy_matches         : 165
+  total_matched         : 165
+  unmatched_cfw         : 28646
+  match_rate_pct        : 0.57
+
+
+TOP 30 MATCHES (by score)
+------------------------------------------------------------
+[ 98.9] [fuzzy_name]
+  CFW  : BEST ODOUR BAKING POWDER DOUBLE ACTING 1000G.
+  Makro: Best odour ผงฟู สูตร ดับเบิ้ลแอ็คติ้ง ตรา เบสท์โอเดอร์ ขนาด 
+  Price CFW=90.0  Makro=160.0
+
+[ 98.4] [fuzzy_name]
+  CFW  : DEVELEY MEDIUM HOT MUSTARD 350G.
+  Makro: Develey (ดิวีเลย์) Medium Hot Mustard (มัสตาร์ดเผ็ดปานกลาง) 
+  Price CFW=115.0  Makro=132.0
+
+[ 98.4] [fuzzy_name]
+  CFW  : DEVELEY BAVARIAN CORNICHONS 330G.
+  Makro: Develey (ดิวีเลย์) Bavarian Cornichons (แตงกวาดองเล็ก) ขนาด 
+  Price CFW=130.0  Makro=160.0
+
+[ 98.4] [fuzzy_name]
+  CFW  : DEVELEY SPICY BURGER SAUCE 370G.
+  Makro: Develey Spicy burger sauce (ซอสเบอร์เกอร์สูตรเผ็ด) ขนาด 370 
+  Price CFW=119.0  Makro=140.0
+
+[ 98.3] [fuzzy_name]
+  CFW  : DEVELEY BAVARIAN GHERKINS 670G.
+  Makro: Develey (ดิวีเลย์) Bavarian Gherkins แตงกวาดองใหญ่ ขนาด 670 
+  Price CFW=185.0  Makro=219.0
+
+[ 98.2] [fuzzy_name]
+  CFW  : DEVELEY WHITE BBQ SAUCE 360G.
+  Makro: Develey White BBQ sauce (ซอสไวท์บาร์บีคิว) 360 กรัม
+  Price CFW=119.0  Makro=140.0
+
+[ 98.1] [fuzzy_name]
+  CFW  : CIRIO EXTRA CHERRY  JAM 280G.
+  Makro: CIRIO Exta Jam ซีริโอ แยมผลไม้ ขนาด 280g Cherry
+  Price CFW=140.0  Makro=175.0
+
+[ 98.0] [fuzzy_name]
+  CFW  : DEVELEY DIJON MUSTARD 350G.
+  Makro: Develey (ดิวีเลย์) Dijon Mustard ขนาด 350 กรัม
+  Price CFW=180.0  Makro=190.0
+
+[ 97.7] [fuzzy_name]
+  CFW  : DEVELEY BBQ SAUCE 430G.
+  Makro: Develey  BBQ sauce (ซอสบาร์บีคิว) ขนาด 430 กรัม
+  Price CFW=105.0  Makro=120.0
+
+[ 96.0] [fuzzy_name]
+  CFW  : DEVELEY BURGER SAUCE 370 G.
+  Makro: Develey  Burger sauce (ซอสเบอร์เกอร์) ขนาด 370 กรัม
+  Price CFW=119.0  Makro=140.0
+
+[ 95.9] [fuzzy_name]
+  CFW  : LONGBEACH COSMOPOLITAN SYRUP 740 ML X1
+  Makro: ลองบีชไซรัปคอสโมโพลิแทน (740 ml) LongBeach Cosmopolitan Syru
+  Price CFW=154.0  Makro=157.0
+
+[ 95.8] [fuzzy_name]
+  CFW  : LONGBEACH PINA COLADA SYRUP 740 ML X1
+  Makro: ลองบีชไซรัปปิญญาโกลาดา (740 ml) LongBeach Pina Colada Syrup 
+  Price CFW=154.0  Makro=157.0
+
+[ 95.1] [fuzzy_name]
+  CFW  : CIRIO EXTRA STREWBERRY JAM 280G.
+  Makro: CIRIO Exta Jam ซีริโอ แยมผลไม้ ขนาด 280g Strawberry
+  Price CFW=140.0  Makro=175.0
+
+[ 95.1] [fuzzy_name]
+  CFW  : LONGBEACH MOJITO SYRUP 740 ML X1
+  Makro: ลองบีชไซรัปโมฮีโต้ (740 ml) LongBeach Mojito Syrup น้ำเชื่อม
+  Price CFW=152.0  Makro=157.0
+
+[ 93.9] [fuzzy_name]
+  CFW  : LONGBEACH MAGARITA SYRUP 740 ML X1
+  Makro: ลองบีชไซรัปมาร์การิต้า (740 ml) LongBeach Margarita Syrup น้
+  Price CFW=152.0  Makro=157.0
+
+[ 93.9] [fuzzy_name]
+  CFW  : AMORA DIJON MUSTARD 430 G.
+  Makro: Amora Dijon Mustard อะโมรา ดิจองมัสตาร์ด 430g
+  Price CFW=210.0  Makro=199.0
+
+[ 93.1] [fuzzy_name]
+  CFW  : BIF CREPE MIX GLUTEN FREE 400 G
+  Makro: บีไอเอฟ Crepe MIX Gluten free 400 G.
+  Price CFW=72.0  Makro=75.0
+
+[ 91.4] [fuzzy_name]
+  CFW  : CIRIO NAPOLETANA PASTA SAUCE 420 G.X1
+  Makro: CIRIO Pasta Sauce ซีริโอ ซอสพาสต้า 420g Napoletana (เจ)
+  Price CFW=145.0  Makro=150.0
+
+[ 91.2] [fuzzy_name]
+  CFW  : BEST ODOUR BAKING SODA 500G.
+  Makro: Best odour เบคกิ้ง โซดา ขนาด 500 กรัม Baking soda 500 กรัม ผ
+  Price CFW=35.0  Makro=45.0
+
+[ 90.9] [fuzzy_name]
+  CFW  : MAILLE WHOLEGRAIN MUSTARD  845 G.
+  Makro: MAILLE Wholegrain Mustard มายด์ โฮลเกรนมัสตาร์ด 845g (ML46)
+  Price CFW=350.0  Makro=319.0
+
+[ 89.6] [fuzzy_name]
+  CFW  : DISCOUNT BEST ODOUR BAKING POWDER DOUBLE ACTING 1000G.
+  Makro: Best odour ผงฟู สูตร ดับเบิ้ลแอ็คติ้ง ตรา เบสท์โอเดอร์ ขนาด 
+  Price CFW=90.0  Makro=160.0
+
+[ 89.5] [fuzzy_name]
+  CFW  : BIF PANCAKE MIX 400 G
+  Makro: บีไอเอฟ PANCAKE MIX 400 G.
+  Price CFW=50.0  Makro=52.0
+
+[ 88.9] [fuzzy_name]
+  CFW  : BIF WAFFLE MIX 400 G
+  Makro: บีไอเอฟ WAFFLE MIX 400 G.
+  Price CFW=55.0  Makro=52.0
+
+[ 88.6] [fuzzy_name]
+  CFW  : LONGBEACH THAI HONEY MANGO PUREE 900 ML X1 BOTTLE
+  Makro: ลองบีชเพียวเร่มะม่วงน้ำดอกไม้ (900 ml) LongBeach Thai Honey 
+  Price CFW=240.0  Makro=253.0
+
+[ 88.6] [fuzzy_name]
+  CFW  : CIRIO ARRABBIATA PASTA SAUCE 420 G.X1
+  Makro: CIRIO Pasta Sauce ซีริโอ ซอสพาสต้า 420g Arrabiatta (พริก)
+  Price CFW=145.0  Makro=150.0
+
+[ 88.2] [fuzzy_name]
+  CFW  : BIF CREPE MIX 400 G
+  Makro: บีไอเอฟ CREPE MIX 400 G.
+  Price CFW=50.0  Makro=52.0
+
+[ 87.8] [fuzzy_name]
+  CFW  : LONGBEACH MIXED BERRIES PUREE 900 ML X1 BOTTLE
+  Makro: ลองบีชเพียวเร่มิกซ์เบอร์รี่ (900 ml.) LongBeach Mixed Berrie
+  Price CFW=240.0  Makro=253.0
+
+[ 87.8] [fuzzy_name]
+  CFW  : LONGBEACH YOUNG COCONUT  SYRUP 740 ML   X1 BOTTLE
+  Makro: ลองบีชไซรัปมะพร้าวน้ำหอม (740 ml) LongBeach Young Coconut Sy
+  Price CFW=152.0  Makro=157.0
+
+[ 87.3] [fuzzy_name]
+  CFW  : CIRIO BORLOTTI BEANS 380 G.
+  Makro: CIRIO Beans Box ซีริโอ ถั่วบรรจุกล่อง 380g Borlotti (ถั่วแดง
+  Price CFW=69.0  Makro=69.0
+
+[ 87.1] [fuzzy_name]
+  CFW  : LA RAMBLA NATURAL ARTICHOKES HEARTS 415 G.
+  Makro: La Rambla Natural Artichoke Heart Whole ลาแรมบลา อาร์ติโชคใน
+  Price CFW=295.0  Makro=415.0
+
+
+HARDEST-TO-MATCH CFW PRODUCTS (top 20 by best_score)
+------------------------------------------------------------
+  CFW : MACKAYS RASPBERRY PRESERVE 340GX1
+  Best: Tiptree Raspberry Preserve ทิพทรี แยมราสเบอรี่ 340g (score=71.9)
+
+  CFW : GINGEN INSTANT GINGER WITH HONEY 18 G X 40 SACHETS
+  Best: จินเจน ขิงผงรสยอดนิยม ผสมบราวน์ชูก้าร์ x 4 ขวด น้ำขิง 380 g. (score=71.6)
+
+  CFW : A ROY SWEET CHILLI SAUCE 1000G.X1
+  Best: [6 ขวด]อสร. น้ำจิ้มไก่ สูตรต้นตำรับ Sweet Chili Sauce ขนาด 3 (score=71.4)
+
+  CFW : PRAPASRI SUKIYAKI SAUCE 500G.
+  Best: มิโชกุ JAPANESE SUKIYAKI SOUP 200 G. (score=71.4)
+
+  CFW : JANGKO ROASTED SUNFLOWER SEEDS 15 G X 12 BAGS
+  Best: เมล็ดทานตะวันอบ 20 กรัม (สำหรับโรยสลัด)  Dr.Green Roasted Su (score=71.4)
+
+  CFW : IMPERIAL WAFFLE MIXED 400G.
+  Best: บีไอเอฟ WAFFLE MIX 400 G. (score=71.4)
+
+  CFW : SNICKERS CHOCOLATE 35 G X4
+  Best: [แพ็ก 4 ชิ้น]  Snickers สนิกเกอร์สรสออริจินัล 35 กรัม x4 (score=71.4)
+
+  CFW : WHITE SESAME ROASTED 500G X20 (CTN)
+  Best: งาขาวคั่ว 75 กรัม (Dr.Green Roasted White Sesame 75 g.) ตรา  (score=71.4)
+
+  CFW : BLUE VITAMIN WATER LYCHEE VIT C + B500ML X6
+  Best: [ยกลัง] B'lue บลู น้ำผสมวิตามินซี 200%  บี3 บี6 บี12 กลิ่นลิ (score=71.3)
+
+  CFW : NONGSHIM SHIN RAMYUN (MUTI-PACK)
+  Best: [ยกลัง] ชินรามยอน สเทอร์ ไฟร์  Shin Ramyun Stir Fry (Nongshi (score=71.2)
+
+  CFW : HEBEN DRIED CHRYSANTHEMUM 500G X1
+  Best: Dr.Green สมุนไพรแห้ง ดอกเก๊กฮวย 100 กรัม ปลอดสาร เกรดA มีอย. (score=71.2)
+
+  CFW : CHESDALE CHEDDAR CHEESE 24 SLICED 500 G.
+  Best: Lactima Cheese Sliced แลคติมา ชีสสไลด์ 130g Cheddar (score=71.2)
+
+  CFW : DISCOUNT UNCLE BARNS WHEY MILK POWDER 500G.
+  Best: Unclebarns เวย์ มิลค์ พาวเดอร์ ทำ เบเกอรี่ ขนม (Whey Milk Po (score=71.2)
+
+  CFW : MEALMATE CHEDDAR CHEESE 24 SLICES 250 G.
+  Best: Lactima Cheese Sliced แลคติมา ชีสสไลด์ 130g Cheddar (score=71.2)
+
+  CFW : IMPERIAL CHEDDAR CHEESE 24 SLICES 500 G.
+  Best: Lactima Cheese Sliced แลคติมา ชีสสไลด์ 130g Cheddar (score=71.2)
+
+  CFW : CASA RINALDI WHITE WINE VINEGAR 500 ML X 1
+  Best: MAILLE White Wine Vinegar มายด์ น้ำส้มสายชูหมักไวน์ขาว 250ml (score=71.2)
+
+  CFW : LONGBEACH LYCHEE FLAVORED SYRUP 740 ML  X1 BOTTLE
+  Best: ลองบีชไซรัปไม่มีแคลอรี่ลิ้นจี่ (740ml.) LongBeach Zero Calor (score=71.1)
+
+  CFW : HAND WHITE PEPPERCORN 10G 24 SACHET X1
+  Best: พริกไทยขาวเม็ด พริกไทยจันทน์แท้ เกรดA 250 กรัม (SiamSpice Wh (score=71.1)
+
+  CFW : DISCOUNT BIF WAFFLE MIX 400 G
+  Best: บีไอเอฟ WAFFLE MIX 400 G. (score=71.1)
+
+  CFW : VIETNAMESE PHO SOUP SET 50G X24 (CTN)
+  Best: สยามเครื่องเทศ ชุดต้มเฝอเวียดนาม 50 กรัม (SiamSpice Vietname (score=71.1)
+

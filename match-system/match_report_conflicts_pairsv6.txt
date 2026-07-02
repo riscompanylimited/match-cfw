@@ -1,0 +1,381 @@
+============================================================
+PRODUCT MATCHING REPORT: CFW vs Makro
+============================================================
+
+  cfw_total               : 28811
+  makro_total             : 14398
+  barcode_matches         : 0
+  fuzzy_matches           : 4029
+  dis_variant_matches     : 1133
+  review_candidates       : 1454
+  total_matched           : 4029
+  total_proposed          : 5483
+  unmatched_cfw           : 23328
+  match_rate_pct          : 13.98
+  proposed_match_rate_pct : 19.03
+  used_translation        : True
+  coarse_top_k            : 150
+  score_threshold         : 0.38
+  review_threshold        : 0.42
+  confidence_tier_counts  : {'high': 802, 'medium': 3227, 'review': 1454, 'unmatched': 23328}
+  confidence_tier_pct     : {'high': 2.78, 'medium': 11.2, 'review': 5.05, 'unmatched': 80.97}
+  weights                 : {'name': 0.55, 'brand': 0.18, 'model': 0.1, 'price': 0.05, 'volume': 0.06, 'dimensions': 0.06}
+
+
+CONFIDENCE BREAKDOWN (% of all CFW products)
+============================================================
+  HIGH   (score>=0.55, est. >95% precision) :   2.78%  (802 / 28,811)
+  MEDIUM (score 0.42-0.55, est. 80-95%)     :  11.20%  (3,227 / 28,811)
+  REVIEW (score 0.35-0.42, needs human check):   5.05%  (1,454 / 28,811)
+  UNMATCHED (score<0.35, no viable match)   :  80.97%  (23,328 / 28,811)
+============================================================
+
+
+TOP 30 MATCHES
+------------------------------------------------------------
+[0.7502] [fuzzy_tfidf]
+  CFW  : HEINZ MAYONNAISE 1 KG
+  Makro: ไฮนซ์ มายองเนส  1 กก.
+  Price: CFW=149.0  Makro=139.0
+  name=0.464 brand=0.180 model=0.000 price=0.047 vol=0.060 dim=0.000
+
+[0.7410] [fuzzy_tfidf]
+  CFW  : KSL WHITE SUGAR 1 KG X 5 BAGS
+  Makro: เคเอสแอล น้ำตาลทรายขาว 1 กก. x 5
+  Price: CFW=130.0  Makro=130.0
+  name=0.451 brand=0.180 model=0.000 price=0.050 vol=0.060 dim=0.000
+
+[0.7398] [fuzzy_tfidf]
+  CFW  : KING RICE BRAN OIL 1 LITRE X1
+  Makro: คิง น้ำมันรำข้าว 1 ล.
+  Price: CFW=68.0  Makro=67.0
+  name=0.471 brand=0.180 model=0.000 price=0.049 vol=0.000 dim=0.040
+
+[0.7397] [fuzzy_tfidf]
+  CFW  : KING RICE BRAN OIL 5 LITRE X1
+  Makro: คิง น้ำมันรำข้าว 5 ล.
+  Price: CFW=335.0  Makro=329.0
+  name=0.471 brand=0.180 model=0.000 price=0.049 vol=0.000 dim=0.040
+
+[0.7375] [fuzzy_tfidf]
+  CFW  : NATUREL CANOLA OIL 1 LITRE X1
+  Makro: เนเชอเรล น้ำมันคาโนล่า 1 ล.
+  Price: CFW=82.0  Makro=82.0
+  name=0.468 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.040
+
+[0.7375] [fuzzy_tfidf]
+  CFW  : NATUREL CANOLA OIL 5 LITRE X1
+  Makro: เนเชอเรล น้ำมันคาโนล่า 5 ล.
+  Price: CFW=410.0  Makro=410.0
+  name=0.468 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.040
+
+[0.7206] [fuzzy_tfidf]
+  CFW  : YOU YEE CHOCOLATE FLAVOURED FILLING 900 G
+  Makro: ยูยี ฟิลลิ่งช็อกโกแลต 900 ก.
+  Price: CFW=37.0  Makro=37.0
+  name=0.471 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7206] [dis_variant_fuzzy]
+  CFW  : DISCOUNT YOU YEE CHOCOLATE FLAVOURED FILLING 900 G
+  Makro: ยูยี ฟิลลิ่งช็อกโกแลต 900 ก.
+  Price: CFW=37.0  Makro=37.0
+  name=0.471 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7183] [fuzzy_tfidf]
+  CFW  : MOCCONA SELECT INSTANT COFFEE 190G GIFTSET
+  Makro: มอคโคน่า ซีเล็ค กาแฟสำเร็จรูป 190 ก.
+  Price: CFW=272.0  Makro=223.0
+  name=0.427 brand=0.180 model=0.000 price=0.031 vol=0.060 dim=0.020
+
+[0.7124] [fuzzy_tfidf]
+  CFW  : SEALECT TUNA STEAK IN BRINE 165 G X 4 CANS
+  Makro: ซีเล็ค ทูน่าสเต็กในน้ำเกลือ 165 ก. x 4
+  Price: CFW=167.0  Makro=160.0
+  name=0.458 brand=0.166 model=0.000 price=0.048 vol=0.000 dim=0.040
+
+[0.7119] [fuzzy_tfidf]
+  CFW  : AKANE MSG 1 KG X1
+  Makro: อากาเนะ ผงชูรส 1 กก.
+  Price: CFW=85.0  Makro=88.0
+  name=0.464 brand=0.180 model=0.000 price=0.048 vol=0.000 dim=0.020
+
+[0.7117] [fuzzy_tfidf]
+  CFW  : KSL WHITE SUGAR 1 KG X 25 BAGS (SACK)
+  Makro: เคเอสแอล น้ำตาลทรายขาว 1 กก. x 25
+  Price: CFW=650.0  Makro=650.0
+  name=0.422 brand=0.180 model=0.000 price=0.050 vol=0.060 dim=0.000
+
+[0.7100] [fuzzy_tfidf]
+  CFW  : BENJARONG FRAGRANT RICE 100% 5 KG X1
+  Makro: เบญจรงค์ ข้าวหอม 100% 5 กก.
+  Price: CFW=116.0  Makro=116.0
+  name=0.471 brand=0.169 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7094] [fuzzy_tfidf]
+  CFW  : BENJARONG JASMINE RICE 100% 5 KG X1
+  Makro: เบญจรงค์ ข้าวหอมมะลิ 100% 5 กก.
+  Price: CFW=187.0  Makro=185.0
+  name=0.471 brand=0.169 model=0.000 price=0.049 vol=0.000 dim=0.020
+
+[0.7078] [fuzzy_tfidf]
+  CFW  : WANGKANAI DEMERARA SUGAR 1 KG X 5 BAGS
+  Makro: วังขนาย น้ำตาลดีเมอเรร่า 1 กก. x 5
+  Price: CFW=122.0  Makro=135.0
+  name=0.451 brand=0.152 model=0.000 price=0.045 vol=0.060 dim=0.000
+
+[0.7069] [fuzzy_tfidf]
+  CFW  : MCCORMICK BAY LEAVES 56 G X1
+  Makro: แม็คคอร์มิค ใบเบย์ 56 กรัม
+  Price: CFW=437.0  Makro=437.0
+  name=0.468 brand=0.169 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7069] [dis_variant_fuzzy]
+  CFW  : DISCOUNT MCCORMICK BAY LEAVES 56 G X1
+  Makro: แม็คคอร์มิค ใบเบย์ 56 กรัม
+  Price: CFW=437.0  Makro=437.0
+  name=0.468 brand=0.169 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.7045] [fuzzy_tfidf]
+  CFW  : KING RICE BRAN OIL ORYZANOL 1 LITRE X1
+  Makro: คิง น้ำมันรำข้าว โอรีซานอล 1 ล.
+  Price: CFW=97.0  Makro=98.0
+  name=0.475 brand=0.180 model=0.000 price=0.049 vol=0.000 dim=0.000
+
+[0.7030] [fuzzy_tfidf]
+  CFW  : AJINOMOTO MSG 1 KG X1
+  Makro: อายิโนะโมะโต๊ะ ผงชูรส 1 กก.
+  Price: CFW=111.0  Makro=111.0
+  name=0.464 brand=0.169 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.6961] [fuzzy_tfidf]
+  CFW  : READY BLINK 150 ML X10
+  Makro: เรดดี้ บลิ้งค์ 150 มล. x 10
+  Price: CFW=120.0  Makro=120.0
+  name=0.446 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.6942] [fuzzy_tfidf]
+  CFW  : KEWPIE SRIRACHA MAYONNAISE 900 G
+  Makro: คิวพี มายองเนสศรีราชา 900 ก.
+  Price: CFW=150.0  Makro=140.0
+  name=0.468 brand=0.180 model=0.000 price=0.047 vol=0.000 dim=0.000
+
+[0.6911] [fuzzy_tfidf]
+  CFW  : NESCAFE GOLD CREMA JAR 200 G X1
+  Makro: เนสกาแฟ โกลด์ เครมา 200 ก.
+  Price: CFW=311.0  Makro=299.0
+  name=0.435 brand=0.168 model=0.000 price=0.048 vol=0.000 dim=0.040
+
+[0.6900] [fuzzy_tfidf]
+  CFW  : BLUE BAND SWEET MARGARINE 454 G.
+  Makro: บลูแบนด์มาการีน รสหวาน 454 กรัม
+  Price: CFW=105.0  Makro=105.0
+  name=0.471 brand=0.169 model=0.000 price=0.050 vol=0.000 dim=0.000
+
+[0.6900] [dis_variant_fuzzy]
+  CFW  : DISCOUNT BLUE BAND SWEET MARGARINE 454 G.
+  Makro: บลูแบนด์มาการีน รสหวาน 454 กรัม
+  Price: CFW=105.0  Makro=105.0
+  name=0.471 brand=0.169 model=0.000 price=0.050 vol=0.000 dim=0.000
+
+[0.6897] [fuzzy_tfidf]
+  CFW  : BENJARONG FRAGRANT RICE 100% 15 KG X1
+  Makro: เบญจรงค์ ข้าวหอม 100% 15 กก.
+  Price: CFW=345.0  Makro=343.0
+  name=0.471 brand=0.169 model=0.000 price=0.050 vol=0.000 dim=0.000
+
+[0.6875] [fuzzy_tfidf]
+  CFW  : HEINZ MAYONNAISE (FULLFAT) 1 KG
+  Makro: ไฮนซ์ มายองเนส  1 กก.
+  Price: CFW=214.0  Makro=139.0
+  name=0.440 brand=0.180 model=0.000 price=0.007 vol=0.060 dim=0.000
+
+[0.6866] [fuzzy_tfidf]
+  CFW  : TIPCO PINEAPPLE JUICE 100% 970ML X3 BOX
+  Makro: ทิปโก้ น้ำสับปะรด 100% 970 มล. x 3
+  Price: CFW=249.0  Makro=233.0
+  name=0.380 brand=0.180 model=0.000 price=0.047 vol=0.060 dim=0.020
+
+[0.6855] [fuzzy_tfidf]
+  CFW  : AJINOMOTO MSG 250 G X 20 PCS
+  Makro: อายิโนะโมะโต๊ะ ผงชูรส 250 ก. x 20
+  Price: CFW=588.0  Makro=588.0
+  name=0.446 brand=0.169 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.6855] [fuzzy_tfidf]
+  CFW  : AJINOMOTO MSG 500 G X 4 PCS
+  Makro: อายิโนะโมะโต๊ะ ผงชูรส 500 ก. x 4
+  Price: CFW=228.0  Makro=228.0
+  name=0.446 brand=0.169 model=0.000 price=0.050 vol=0.000 dim=0.020
+
+[0.6850] [fuzzy_tfidf]
+  CFW  : YAMAMORI - THAI TERIYAKI SAUCE 1 LIRE X1
+  Makro: ยามาโมริ ซอสเทอริยากิ 1 ลิตร
+  Price: CFW=129.0  Makro=129.0
+  name=0.415 brand=0.180 model=0.000 price=0.050 vol=0.000 dim=0.040
+
+
+REVIEW QUEUE (top 20 by score)
+------------------------------------------------------------
+[0.4200] [review_queue]
+  CFW  : OISHI EATO FROZEN STEAMED PORK GYOZA 50 PCS. 1.1 KG. X 6 PAC
+  Makro: โออิชิ อีทโตะ เกี๊ยวซ่าแช่แข็ง 20 ก./ชิ้น (50ชิ้น/แพ็ค)
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4199] [review_queue]
+  CFW  : LONGBEACH LEMON WITH HONEY SYRUP 740 ML X1 BOTTLE
+  Makro: ลองบีช ไซรัป กลิ่นเลมอนผสมน้ำผึ้ง 740 มล.
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4199] [review_queue]
+  CFW  : DOZO JAPANESE RICE CRACKER ORIGINAL 11.2 G X12
+  Makro: โดโซะ มินิ ข้าวหอมญี่ปุ่นอบกรอบ รสคอร์นชีส 12 ก. x 12
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4199] [review_queue]
+  CFW  : CHEETOS PUFFS CHEESY CHEESE 15G X12
+  Makro: ชีโตส พัฟ รสชีสซี่ ชีส 50 ก. x 3
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4198] [review_queue]
+  CFW  : J LEK SPICY DIPPING SAUCE FOR GRILLED 1000G.X1
+  Makro: J-Lek (เจ๊เล็ก) น้ำจิ้มปิ้งย่าง สูตรเผ็ด ขนาด 1,000 กรัม
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4198] [review_queue]
+  CFW  : HITTO BRAND CANDY CHEWY  MIX  FLAVORED 3G X 100
+  Makro: ฮิตโต ลูกอมเคี้ยวหนึบ เย็น 2 ชั้น รวมรส 100 ชิ้น
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4198] [review_queue]
+  CFW  : SUPER CEREAL DOUBLE OAT 30G X15 SACHETS
+  Makro: ซุปเปอร์ เครื่องดื่มธัญญาหาร สูตรข้าวกล้อง 30 กรัม x 20 ซอง
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4198] [review_queue]
+  CFW  : MEAJIN PICKLED GARLIC 1,800G X1
+  Makro: แม่จินต์ กระเทียมดอง 1.8 กก.
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4198] [dis_variant_review]
+  CFW  : DISCOUNT MEAJIN PICKLED GARLIC 1,800G X1
+  Makro: แม่จินต์ กระเทียมดอง 1.8 กก.
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4197] [review_queue]
+  CFW  : HI Q SWEET CHILLI SAUCE 10G.X100
+  Makro: ไฮคิว น้ำจิ้มไก่ 10 ก. 100 ซอง
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4197] [review_queue]
+  CFW  : VITADAY VITAMIN WATER B MILK TEA  470ML.X6
+  Makro: วิตอะเดย์ บี กลิ่นชานม 470 มล. x 6
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4197] [review_queue]
+  CFW  : S&B CHILI GARLIC EDAMAME SEASONING MIX 25.2 G. X1
+  Makro: เอส แอนด์ บี ผงปรุงถั่วแระญี่ปุ่น เอดามาเมะ รสพริกและกระเทีย
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4197] [review_queue]
+  CFW  : YUPI SOUR BONZ SOUR WATERMELON 10G. X12
+  Makro: ยูปี้ กัมมี่ ซาวร์บอนซ์ แตงโม10 ก. x 12
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4196] [review_queue]
+  CFW  : EMBORG WHIP TOPPING CREAM 1 KG. X 12 PACK (CARTON)
+  Makro: เอ็มบอร์ก วิปท็อปปิ้ง แช่เย็น 1 กก.
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4196] [review_queue]
+  CFW  : SAMYANG RAMEN BULDAK QUATTRO CHEESE 145G.X5
+  Makro: ซัมยัง ราเม็งกึ่งสำเร็จรูป รสไก่เผ็ด 145 ก. x 5
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4196] [review_queue]
+  CFW  : REAL THAI COCONUT MILK 500 ML X3 BOTTLE
+  Makro: อัมพวา กะทิขวด 500 มล. x 3
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4196] [review_queue]
+  CFW  : HAIDILAO SHABU MALA SOUP 1KG.
+  Makro: ไหตี่เลา ซุปหม่าล่า 1 กก.
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4196] [review_queue]
+  CFW  : TWININGS EARL GREY TEA 2 G X50
+  Makro: ทไวนิงส์ ชาเอิร์ลเกรย์ 2 ก. x 25
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4195] [review_queue]
+  CFW  : DOIKHAM 50% PASSION FRUIT JUICE 200 ML X4 BOX
+  Makro: ดอยคำ น้ำเสาวรส 50% 1 ล.
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+[0.4195] [review_queue]
+  CFW  : PURE FOODS CHEESY DIP 1KG
+  Makro: เพียวฟู้ดส์ มายองเนสจิ้มเฟรนช์ฟรายส์ รสชีส 1 กก.
+  Flags: type=[] anatomy=[] flavor=[] filling=[] brand_pen=False
+
+
+HARDEST-TO-MATCH (top 20 by best_score)
+------------------------------------------------------------
+  CFW : HALLS XS CANDY MENTHOLYPTUS 12G X12
+  Best: ฮอลล์ เอ็กซ์เอส รสเมนโทลิปตัส 12 ก. x 12 (score=0.38)
+
+  CFW : SAN PELLEGRINO SPARKLING MINERAL WATER CHERRY & POMEGRAMATE 
+  Best: ซาน เพลลีกรีโน น้ำแร่ธรรมชาติชนิดมีฟอง 500 มล. แพ็ค 3 ขวด (score=0.3799)
+
+  CFW : TABERU SEAWEED FOR MAKING ONIGIRI 50G.
+  Best: ทาเบรุ สาหร่ายห่อข้าวสามเหลี่ยม 50 กรัม (score=0.3799)
+
+  CFW : NGUAN CHIANG FERMENTED SOY BEAN 805G.X3
+  Best: ง่วนเชียง เต้าเจี้ยวเม็ดสูตร 1 ขนาด 805 ก. x 3 (score=0.3798)
+
+  CFW : MAMA CUP YENTAFO TY MOHFAI 60G.X 6
+  Best: มาม่า คัพ เส้นหมี่น้ำใส 50 ก. x 6 (score=0.3798)
+
+  CFW : FROZEN FROG SKIN OFF 1 KG_PACK
+  Best: เอสพีเอฟ น้ำมะนาวแช่แข็ง 1 กก. (score=0.3798)
+
+  CFW : DIS_FROZEN FROG SKIN OFF 1 KG_PACK
+  Best: เอสพีเอฟ น้ำมะนาวแช่แข็ง 1 กก. (score=0.3798)
+
+  CFW : YOU YEE PINEAPPLE PIE J 300GX10PCS
+  Best: พายสับปะรด 10 ชิ้น (score=0.3797)
+
+  CFW : DISCOUNT YOU YEE PINEAPPLE PIE J 300GX10PCS
+  Best: พายสับปะรด 10 ชิ้น (score=0.3797)
+
+  CFW : DAIRY VALLEY FROZEN MOZZARELLA CHEESE DICED 1 KG.
+  Best: แดรี่โกลด์ มอสซาเรลล่าชีสเส้น 1 กก. (score=0.3796)
+
+  CFW : DOUBLE BEAR BRAND FRIED BANANA FLOUR 851G X1 BAG
+  Best: หมีคู่ดาว แป้งกล้วยทอด 851 ก. (score=0.3796)
+
+  CFW : DIS_DAIRY VALLEY FROZEN MOZZARELLA CHEESE DICED 1 KG.
+  Best: แดรี่โกลด์ มอสซาเรลล่าชีสเส้น 1 กก. (score=0.3796)
+
+  CFW : SMART CHEF SHREDDED BAMBOO SHOOT 1000G X24 (CTN)
+  Best: สมาร์ทเชฟ ผักกาดดองเปรี้ยว หั่นฝอย 1000 กรัม (score=0.3795)
+
+  CFW : FIAMMA BUTTER BEANS 400GX1
+  Best: ไฟมมา วีสุเวียนา ถั่วหัวช้างในน้ำเกลือ 400 กรัม (score=0.3795)
+
+  CFW : BETAGRO CHICKEN THIGH 1 KG
+  Best: น่องติดสะโพกไก่ 1 กก. (score=0.3795)
+
+  CFW : PM_MORAKOT PALM OIL 1 LITRE X 1 BOTTLE
+  Best: มรกต น้ำมันปาล์มขวด 1 ล. 12 ขวด (score=0.3795)
+
+  CFW : DIS_BETAGRO CHICKEN THIGH 1 KG
+  Best: น่องติดสะโพกไก่ 1 กก. (score=0.3795)
+
+  CFW : RAITIP FRIED SHALLOT 500G X10 (CTN)
+  Best: ไร่ทิพย์ หัวหอมเจียว 500 ก. (score=0.3793)
+
+  CFW : SUAN THAI CURRY POWDER 500G X20 (CTN)
+  Best: สวนไทย ผงพะโล้ 500 ก. (score=0.3793)
+
+  CFW : TIVOLI COMBO WAFER FILLED WITH CHOCOLATE FLAVOURED CREAM CAR
+  Best: ทิวลี่ ทวิน จัมโบ้ เวเฟอร์สอดไส้ครีมเคลือบช็อกโกแลต 35 ก. x  (score=0.3793)
+

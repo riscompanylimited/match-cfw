@@ -1,0 +1,2 @@
+cd match
+python run.py --cfw cfw_release1.json --output matched_release1.json --report report_release1.txt
